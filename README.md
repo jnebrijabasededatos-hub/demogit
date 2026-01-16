@@ -5,6 +5,6 @@ Ramas
 
 Hemos aprendido
 git branch
-git 
+git checkout
 git merge
 git
